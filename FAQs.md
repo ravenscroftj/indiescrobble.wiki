@@ -19,6 +19,8 @@ IndiePub uses the [Micropub JSON syntax](https://www.w3.org/TR/micropub/#json-sy
  - If you provide a `rating` then this is also sent as a property of the post.
  - Finally any `content` provided is passed through transparently from the text input. Therefore if your micropub endpoint supports markdown or HTML you can provide this kind of content when you fill in the form.
 
+**Remember: Indiescrobble will render the exact JSON payload it plans to send to your micropub endpoint on the Preview page so you can always double check it before you click submit***
+
 An illustration of a minimal post can be found below:
 
 ```json
