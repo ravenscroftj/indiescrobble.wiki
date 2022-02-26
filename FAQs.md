@@ -84,7 +84,12 @@ An illustration of the `watch-of` property in context
 }
 ```
 
-# Misc
+# Legal/Copyright
 
-## Is it copyright infringement to display movie/tv posters, book covers, album covers on my website?</h3>
-I am not a lawyer however, it is my understanding that review is an example of "fair usage" of related promotional material as per <a href="https://splc.org/2019/03/ask-splc-can-we-use-an-image-found-online-to-illustrate-a-movie-review/">this legal thread</a>
+## Is IndieScrobble infringing copyright by providing metadata, including thumbnails, for media items?
+
+IndieScrobble is non-profit loss-making open source service that displays freely available metadata hosted by third party metadata providers such as [IMDB](https://www.imdb.com/) and optionally forwards this metadata to users' websites. All use cases of IndieScrobble should be covered by [fair dealing](https://www.gov.uk/guidance/exceptions-to-copyright#criticism-review-and-reporting-current-events). 
+
+## Is it copyright infringement to display movie/tv posters, book covers, album covers on my website?
+
+I am not a lawyer however, it is my understanding that including promotional images from media items in a review is an example of [fair usage](https://splc.org/2019/03/ask-splc-can-we-use-an-image-found-online-to-illustrate-a-movie-review/) or [fair dealing](https://www.gov.uk/guidance/exceptions-to-copyright#criticism-review-and-reporting-current-events) of related promotional material.
