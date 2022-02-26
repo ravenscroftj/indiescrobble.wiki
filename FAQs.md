@@ -8,7 +8,8 @@ The site is inspired by [Last.FM](https://www.last.fm/)'s audioscrobbler platfor
 
 
 ## How do I sign up for IndieScrobble?
-IndieScrobble uses [IndieAuth](https://indieauth.com/) to authenticate you against your website's micropub endpoints. It also uses your IndieAuth [rel-me](https://indieweb.org/rel-me) identity as a way to store a historical record of the posts that you make with the tool.
+No need to sign up - just sign in with your [IndieAuth](https://indieauth.com/) identity to authenticate you against your website's micropub endpoints. It also uses your IndieAuth [rel-me](https://indieweb.org/rel-me) identity as a way to store a historical record of the posts that you make with the tool.
+
 
 # Micropub Questions
 
